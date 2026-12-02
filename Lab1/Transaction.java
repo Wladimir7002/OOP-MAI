@@ -4,13 +4,13 @@ public class Transaction extends FinancialOperation {
     private String description;
 
     public Transaction(
-            String operationId,
+            String id,
             double amount,
             String paymentMethod,
             String currency,
             String description
     ) {
-        super(operationId, amount);
+        super(id, amount);
         setPaymentMethod(paymentMethod);
         setCurrency(currency);
         setDescription(description);
